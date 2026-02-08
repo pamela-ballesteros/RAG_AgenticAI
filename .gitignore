@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.egg-info/
+
+# Virtual environments
+.venv
+
+# Local env
+.env
+.env.*
+
+# Local data / indexes
+data/raw_html/
+data/cleaned_jsonl/
+data/article_urls.json
+index/chroma/
